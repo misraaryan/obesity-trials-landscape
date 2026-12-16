@@ -6,12 +6,14 @@ Data snapshot: 18 November 2026.
 
 **Interactive dashboard:** [India in the Global Obesity Drug Race on Tableau Public](https://public.tableau.com/app/profile/aryan.misra/viz/IndiaintheGlobalObesityDrugRace/IndiaintheGlobalObesityDrugRace)
 
+[![Dashboard: India in the Global Obesity Drug Race](https://public.tableau.com/static/images/In/IndiaintheGlobalObesityDrugRace/IndiaintheGlobalObesityDrugRace/1.png)](https://public.tableau.com/app/profile/aryan.misra/viz/IndiaintheGlobalObesityDrugRace/IndiaintheGlobalObesityDrugRace)
+
 ## Key findings
 
 1. **Industry is taking over obesity research.** Industry sponsored 7 to 11% of new interventional obesity trials each year from 2010 to 2021. In 2025 it was 26%. Interventional trials started per year more than doubled, from 412 (2010) to 897 (2025).
 2. **Two companies dominate, and new drug classes are arriving fast.** Novo Nordisk (142 trials since 2018) and Eli Lilly (121) each run 56 Phase 3 obesity trials. GIP/GLP-1 dual agonists such as tirzepatide went from 0 trials before 2018 to 135 since 2022. Oral small-molecule GLP-1 pills went from 0 to 45.
 3. **China builds its own pipeline; India hosts other companies' trials.** Since 2018, 257 industry obesity drug trials had Chinese sites, and 207 of them ran only in China. India had 46, of which 2 ran only in India and 41 were Phase 3 trials of multinational drugs. Six of the 15 most active industry sponsors are Chinese companies.
-4. **India's home-grown drug activity is invisible to global trackers.** After semaglutide's Indian patent expired in March 2026, seven Indian companies (Alkem, Emcure, Hetero, Macleods, Natco, Sun Pharma, Zydus) registered Phase 3 semaglutide trials in CTRI in 2025 and 2026. All are India-only, and none appear in ClinicalTrials.gov's obesity records.
+4. **India's home-grown drug activity is invisible to global trackers.** Ahead of semaglutide's Indian patent expiry in March 2026, seven Indian companies (Alkem, Emcure, Hetero, Macleods, Natco, Sun Pharma, Zydus) registered Phase 3 semaglutide trials in CTRI in 2025 and 2026. All are India-only, and none appear in ClinicalTrials.gov's obesity records.
 5. **Most obesity research registered in India is not drug research.** Of 796 interventional obesity trials in CTRI, 54% test traditional medicine (Ayurveda, Unani, Homoeopathy, Siddha) and 13% test yoga or exercise. Only 3% test classified anti-obesity drugs.
 6. **Results reporting is weak.** Only 31% of completed industry trials and 18% of non-industry trials on ClinicalTrials.gov posted results.
 
